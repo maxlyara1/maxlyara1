@@ -1,37 +1,35 @@
 # Maksim Lyara
 
-**ML / AI Systems Engineer** - AI Agents, Hybrid RAG, Production ML & Optimization
+**ML / AI Systems Engineer** - 3 years of full-time production experience building multi-agent LLM platforms, hybrid RAG, and mathematical optimization systems (JSC Akrikhin, ex-Mars).
+M.Sc. in Artificial Intelligence & Behavioral Economics at **ITMO University** (Merit Portfolio Competition Winner).
 
-Moscow | Telegram: [@maxlyara1](https://t.me/maxlyara1) | Email: [maks.lyara@gmail.com](mailto:maks.lyara@gmail.com) | [Resume PDF (EN)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EN.pdf) | [Резюме PDF (RU)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV.pdf)
+**Contacts:** Moscow, Russia | [LinkedIn](https://www.linkedin.com/in/maksim-lyara-4b6441319/) | [maks.lyara@gmail.com](mailto:maks.lyara@gmail.com) | [Telegram (@maxlyara1)](https://t.me/maxlyara1)
+**CV (PDF):** [EN 1-Page (AI/LLM)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EN.pdf) | [EN 2-Page (EU/UK)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EU_2p.pdf) | [RU (AI/LLM)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV.pdf) | [RU (DS/Optimization)](https://github.com/maxlyara1/CV/blob/main/Lyara_DS_CV.pdf) | [EN (DS/Optimization)](https://github.com/maxlyara1/CV/blob/main/Lyara_DS_CV_EN.pdf)
 
-## Commercial Experience
+## Selected Production & R&D Impact
 
-**JSC Akrikhin** - ML / AI Systems Engineer *(Mar 2025 - Present)*
-- **Enterprise AI Agents & Platform Core Modules (152-FZ):** Launched **10+ domain AI agents** within the unified corporate web interface (role-scoped PPTX/PDF sales presentation builder, field-force copilot, operational agents). Built shared reliability and compliance modules for the platform: seamless failover across cloud LLM providers, real-time PII redaction for 152-FZ compliance, and automated LLM-as-a-Judge quality evaluation.  
-  *Stack: `FastAPI`, `LangGraph`, `MCP`, `PostgreSQL`, `Natasha`, `Cloud LLM APIs (Qwen, DeepSeek, YandexGPT)`*
-- **Manufacturing & Quality AI Agents (RAG, Text-to-SQL):** On top of the shared agent platform, launched **4 agents** across **2,250 manufacturing SOPs** (208k chunks) and quality incident records with validated SQL generation. Achieved **98.5%** QA accuracy on the quality-assurance benchmark with **0.12s** filtered hybrid search latency.  
-  *Stack: `Docling`, `Qdrant`, `Qwen3-Embedding`, `BM25`, `Cross-Encoder`, `sqlglot`*
-- **Retail Pharmacy Price Monitoring & Analytics:** Built daily price collection from scratch across **89 cities** via pharmacy aggregators and chain websites (**covering 58 pharmacy chains**), normalizing dosage and pack catalogs. To prevent frequent site layout changes from causing multi-day gaps in price time series or constant manual parser fixes, paired standard HTML parsing with automatic fallback to a low-cost LLM when selectors break (**97.8% completeness** at **3x lower token cost** than pure LLM scraping), feeding **3 analytics AI agents**.  
-  *Stack: `Python`, `Playwright`, `Firecrawl`, `ClickHouse`*
-- **Safety Stock Optimization (S&OP):** Developed a safety-stock system across **195 SKUs** combining integer optimization and gradient boosting with probability calibration. In a 12-month backtest, cut **out-of-stock (stockout) incidents by 24.2%** while **freeing up 14.8% of warehouse inventory** (achieving a **13% reduction in planned safety stock** during the S&OP pilot without service-level loss).  
-  *Stack: `python-mip (CBC)`, `CatBoost`, `Optuna`, `ClickHouse`, `DataLens`*
-- **Data & ML Pipeline Architecture (Airflow 3):** Refactored the orchestration repository and adapted scheduled data and ML pipelines to Airflow 3, introducing unified project configuration, failure alerting, and structured analytical data-mart builds.  
-  *Stack: `Airflow 3`, `ClickHouse`, `PostgreSQL`, `Kafka (Debezium CDC)`, `Docker`*
-- **Computer Vision for Pharmacy Shelf Audit:** Built the pre-labeling and annotation quality-control workflow in Label Studio, fine-tuned and benchmarked package detectors (**YOLOv12** vs. production **YOLOv8**), and co-designed the two-stage shelf-recognition pipeline with metric-learning SKU classification (**DINOv2**).  
-  *Stack: `PyTorch`, `YOLOv8`, `YOLOv12`, `DINOv2`, `Label Studio`, `MinIO (S3)`*
+| System | Architecture | Verified Outcome |
+| :--- | :--- | :--- |
+| **Enterprise Multi-Agent LLM Platform** *(JSC Akrikhin)* | FastAPI, LangGraph, MCP, pre-first-token cloud LLM failover, prefix caching, regulated PII redaction, 7 isolated read-only ClickHouse domains, LLM-as-a-Judge, Kafka CDC | **13 domain AI agents** in production (PPTX/PDF deck generation with visual audit, CRM copilot, operational workflows), **10-15s** fallback degradation (eliminating 5-6 min hangs) |
+| **Hybrid GxP RAG & Validated Text-to-SQL** *(JSC Akrikhin)* | Qdrant (payload indexing), Qwen3-Embedding, BM25, Cross-Encoder, Docling, EasyOCR, AST-validated sqlglot across ~2,600 SOP versions (225k chunks), 625 policies, and 6 quality marts | **98.5% QA accuracy** (64/65 benchmark), filtered hybrid search cut from 40-60s timeouts to **0.12s (>300x, 0 timeouts)** |
+| **Safety Stock Optimization & Retail Intelligence** *(JSC Akrikhin)* | Mixed-integer programming (python-mip/CBC), calibrated CatBoost, SHAP/Waterfall across 195 SKUs (10 monthly cycles), plus daily price ingestion across 75 cities and 58 chains (Playwright, ClickHouse, selector-break LLM fallback) | **-24% stockout incidents** (5.9% vs. 7.7%) at **-15% inventory value** across 2,081 backtest decisions ([Global CIO Project of the Year 2026](https://globalcio.ru/projectoftheyear/list/62050/)), **97.8%** time-series completeness |
+| **[Multimodal Video-RAG](https://github.com/maxlyara1/multimodal-video-search)** *(Open-Source)* | FastAPI, Qdrant, Whisper Turbo (ASR), EasyOCR (screen text), BLIP (visual captions), Qwen3-Embedding, active modality routing, Max-per-Modality late fusion | **Hit@1: 66% -> 90%** (+24 pp vs. ASR-only baseline), **Hit@3: 96%**, **0.42s** mean local latency (50-query / 31-video benchmark) |
+| **Local LLM Speculative Decoding** *(Apple Silicon / MLX R&D)* | 3-phase offline self-distillation (Top-64 KL) of a 60M MTP (K=3) draft head with 512 frozen MoE experts, mixed 4/8-bit quantization, holdout validation gate, hybrid linear-attention (GDN) prefix-cache fixes, SSD embedding offload | **+21% end-to-end tok/s** (30.5 -> 36.9) at ~60k context (D1 acceptance 60.5% -> 73.6%), **97-99%** prefix-cache hit rate, **-31 GB RAM** |
 
-**Mars L.L.C.** - ML Engineer *(Dec 2023 - Dec 2024)*
-- **Sales Target Setting & B2B Outlet Retention:** Built an internal web service automating time-series forecasting and target setting across **6 commercial KPIs** for field sales teams to replace manual Excel planning. Deployed a geospatial and transactional B2B outlet churn model, **reducing active outlet churn by 7%**.  
-  *Stack: `Python`, `CatBoost`, `SHAP`, `Streamlit`*
-- **Shelf Compliance Vision & Catalog Structuring:** Fine-tuned a shelf-display compliance and spoofed photo-report detector on field store audits (**F1 = 0.92**, **+20% display compliance**). Deployed a neural language model extracting structured product attributes from raw catalog titles.  
-  *Stack: `PyTorch`, `EfficientNet-B3`, `Albumentations`, `BERT`*
+## Earlier Production ML (Mars L.L.C., Dec 2023 - Dec 2024)
 
-## Open-Source ML Project
+- **Commercial KPI Forecasting & B2B Retention:** Built an internal time-series forecasting and target-setting web service (CatBoost, Streamlit) covering **6 commercial KPIs** for field sales teams, and deployed a geospatial and transactional B2B churn model (SHAP) reducing **active outlet churn by 7%**.
+- **Shelf Compliance Vision & Catalog NLP:** Fine-tuned a shelf-display compliance and spoofed photo-report detector (PyTorch, EfficientNet-B3, Albumentations: **F1 = 0.92**, **+20% display compliance**) and deployed a BERT model extracting structured attributes from raw catalog strings.
 
-- **[multimodal-video-search](https://github.com/maxlyara1/multimodal-video-search):** Semantic video and timestamped scene search across speech transcripts, on-screen text, and visual frames. Query-modality routing and cross-modal score fusion increased **Hit@1 from 66% to 90%** (**Hit@3 = 96%**).  
-  *Stack: `FastAPI`, `Qdrant`, `Whisper Turbo`, `EasyOCR`, `BLIP`, `Qwen3-Embedding`*
+## Featured Repositories
 
-## Education & Core Stack
+- [`multimodal-video-search`](https://github.com/maxlyara1/multimodal-video-search) - Open-source timestamped semantic video search across speech, on-screen OCR, and visual frames (reproducible benchmark, Docker, MIT).
+- [`CV`](https://github.com/maxlyara1/CV) - Single-page and 2-page LaTeX/PDF resumes (EN & RU, ATS-verified).
+- [`motion-picture-abm`](https://github.com/maxlyara1/motion-picture-abm) - ITMO M.Sc. graduate research on agent-based and econometric modeling of media markets under regulatory constraints.
 
-- **Education:** M.Sc. in AI & Behavioral Economics, **ITMO University** (2026-2028, Portfolio Competition Winner) | B.Sc. in Digital Economics, **RANEPA Moscow** (2022-2026, GPA 4.37/5.0, 3rd Place RedLab Time-Series Anomaly Detection Hackathon). | **Languages:** English (B2), Russian (Native)
-- **Core Stack:** `Python`, `PyTorch`, `FastAPI`, `LangGraph`, `MCP`, `Qdrant`, `Text-to-SQL (sqlglot)`, `CatBoost`, `LightGBM`, `python-mip (CBC)`, `YOLOv8/v12`, `DINOv2`, `Airflow 3`, `ClickHouse`, `PostgreSQL`, `Kafka CDC`, `Docker`, `Playwright`, `Label Studio`, `DataLens`
+## Core Stack & Education
+
+- **LLM & AI Systems:** Python, PyTorch, FastAPI, LangGraph, MCP, Qdrant, Qwen3-Embedding, BM25, Cross-Encoder, Docling, EasyOCR, sqlglot, MLX
+- **Production ML, Optimization & CV:** CatBoost, LightGBM, Scikit-learn, Optuna, SHAP, python-mip (CBC), YOLOv8 / YOLOv12, DINOv2, EfficientNet-B3, Label Studio
+- **Data & Infrastructure:** ClickHouse, PostgreSQL, Apache Airflow 3, Apache Kafka (Debezium CDC), Docker, Playwright, MinIO (S3), Linux, Git
+- **Education:** M.Sc. in AI & Behavioral Economics, **ITMO University** (2026 - 2028, Merit Portfolio Competition Winner) | B.Sc. in Digital Economics, **RANEPA** (2022 - 2026, 3rd Place RedLab Industrial Time-Series Anomaly Detection Hackathon) | **Languages:** English (B2), Russian (Native)
