@@ -4,7 +4,7 @@
 M.Sc. in Artificial Intelligence & Behavioral Economics at **ITMO University** (Merit Portfolio Competition Winner).
 
 **Contacts:** Moscow, Russia | [LinkedIn](https://www.linkedin.com/in/maksim-lyara-4b6441319/) | [maks.lyara@gmail.com](mailto:maks.lyara@gmail.com) | [Telegram (@maxlyara1)](https://t.me/maxlyara1)
-**CV (PDF):** [EN 1-Page (AI/LLM)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EN.pdf) | [EN 2-Page (EU/UK)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EU_2p.pdf) | [RU (AI/LLM)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV.pdf) | [RU (DS/Optimization)](https://github.com/maxlyara1/CV/blob/main/Lyara_DS_CV.pdf) | [EN (DS/Optimization)](https://github.com/maxlyara1/CV/blob/main/Lyara_DS_CV_EN.pdf)
+**CV (PDF):** [English CV (PDF)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV_EN.pdf) | [Russian CV (PDF)](https://github.com/maxlyara1/CV/blob/main/Lyara_MLE_CV.pdf)
 
 ## Selected Production & R&D Impact
 
@@ -25,7 +25,7 @@ M.Sc. in Artificial Intelligence & Behavioral Economics at **ITMO University** (
 ## Featured Repositories
 
 - [`multimodal-video-search`](https://github.com/maxlyara1/multimodal-video-search) - Open-source timestamped semantic video search across speech, on-screen OCR, and visual frames (reproducible benchmark, Docker, MIT).
-- [`CV`](https://github.com/maxlyara1/CV) - Single-page and 2-page LaTeX/PDF resumes (EN & RU, ATS-verified).
+- [`CV`](https://github.com/maxlyara1/CV) - Single-page LaTeX/PDF resumes (EN & RU, ATS-verified).
 - [`motion-picture-abm`](https://github.com/maxlyara1/motion-picture-abm) ([interactive schema](https://maxlyara1.github.io/motion-picture-abm/)) - ITMO M.Sc. research: Agent-Based Modeling of Media Production Structure with Consumer Public Opinion Dynamics under Regulatory Interventions.
 
 ## Core Stack & Education
