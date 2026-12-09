@@ -17,9 +17,9 @@ M.Sc. in Artificial Intelligence & Behavioral Economics at **ITMO University** (
 | **[Multimodal Video-RAG](https://github.com/maxlyara1/multimodal-video-search)** *(Open-Source)* | FastAPI, Qdrant, Whisper Turbo (ASR), EasyOCR (screen text), BLIP (frame captions), Qwen3-Embedding, cross-modal Max-per-Modality late score fusion | Video-level **Hit@1: 66% -> 90%** (+24 pp vs. ASR baseline), **Hit@3: 96%**, **0.42s** mean local latency (50-query / 31-video benchmark) |
 | **Custom LLM Assembly & MLX Inference (Qwen4-35B-A3B)** *(Apple Silicon R&D)* | Single-pass mixed-precision 6/8-bit + BF16 multimodal MoE assembly from 4 open-weights checkpoints (BF16 layer transplant, fp32 LoRA, speculative decoding MTP head) + MLX runtime patches (GPU logit mask, tool-parser fixes) | Byte-identical Vision encoder and **100%** greedy parity, benchmarked **10+ builds**: **15-31% faster decode** (35k context, up to **145 tok/s**), zero CJK token leaks and dropped tool calls |
 
-## Earlier Production ML (Mars L.L.C., Dec 2023 - Dec 2024)
+## Earlier Production ML (Mars L.L.C., Nov 2023 - Dec 2024)
 
-- **KPI Forecasting & B2B Retention:** Built a forecasting and monthly target-setting web service (CatBoost, Streamlit) from scratch across **6 commercial KPIs** for field sales teams. Contributed to a geospatial and transactional B2B churn model (SHAP) that **cut active outlet churn by 7%**.
+- **KPI Forecasting & B2B Retention:** Built a forecasting and monthly target-setting web service (CatBoost, Streamlit) from scratch across **6 commercial KPIs** for field sales teams. Contributed to a geospatial and transactional B2B churn model that **cut active outlet churn by 7%**.
 - **Shelf Vision & Catalog NLP:** Fine-tuned an **EfficientNet-B3 image classifier** (PyTorch, Albumentations, **F1 = 0.92**) to audit shelf compliance and flag invalid or re-photographed field reports, raising compliant store displays by **20%**. Deployed a fine-tuned BERT model to extract structured attributes from raw catalog titles.
 
 ## Featured Repositories
