@@ -26,7 +26,7 @@ At **Akrikhin**, I shipped **13 AI agents** for sales, manufacturing and analyti
 
 I also automated monthly safety stock planning. In a one-year backtest across 2,081 decisions, the model produced **15% lower inventory value and 24% fewer projected stockouts** than expert targets. [Read the Global CIO case study](https://globalcio.ru/projectoftheyear/list/62050/)
 
-At **Mars**, I replaced manual Excel reports with a forecasting tool that calculates monthly targets for six commercial KPIs.
+At **Mars**, I built a forecasting tool for field sales teams in two months. It predicts six commercial KPIs and sets monthly targets.
 
 ## Local inference
 
