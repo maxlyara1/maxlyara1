@@ -26,8 +26,8 @@ At **Akrikhin**, I shipped **13 AI agents** for sales, manufacturing and analyti
 
 I also automated monthly safety stock planning. In a one-year backtest across 2,081 decisions, the model produced **15% lower inventory value and 24% fewer projected stockouts** than expert targets. [Read the Global CIO case study](https://globalcio.ru/projectoftheyear/list/62050/)
 
-At **Mars**, I built a forecasting tool for field sales teams in two months. It predicts six commercial KPIs and sets monthly targets.
+At **Mars** (Data Scientist, Nov 2023 - Dec 2024), I built an internal Python and Streamlit web service from scratch to calculate monthly targets across six commercial KPIs for field sales teams, and developed linear models estimating execution effort per KPI gain and the sales impact of KPI shifts.
 
 ## Local inference
 
-I experiment with multimodal language models on Apple Silicon. For a custom Qwen4-35B-A3B build in MLX, I compared two multi-token prediction heads. Replacing the default head raised mean decode speed from 111.6 to 128.4 tokens/s in a 21-turn test.
+I research local LLM inference and speculative decoding on Apple Silicon (MLX). I trained a 60M speculative-decoding MTP head via offline Top-64 KL self-distillation over a frozen 512-expert Qwen3.8-Flash-Next MoE: across 290 multi-turn runs (~60k context), first-token draft acceptance rose from 61% to **73.6%** and end-to-end throughput increased by **21%**. I also built streaming SSD offload for 51B embeddings (**-31 GB RAM**) with a hot-row L1 cache and raised hybrid KV/GDN prefix-cache reuse to **97-99%**. Separately, I assembled a multimodal Qwen4-35B-A3B MoE from 4 checkpoints with pre-quantization LoRA merge and MTP head swap (**111.6 -> 128.4 tok/s**).
