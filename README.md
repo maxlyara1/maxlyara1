@@ -31,3 +31,11 @@ At **Mars** (Data Scientist, Nov 2023 - Dec 2024), I built an internal Python an
 ## Local inference
 
 I research local LLM inference and speculative decoding on Apple Silicon (MLX). I trained a 60M MTP head (Top-64 KL self-distillation on a frozen Qwen3.8-Flash-Next MoE) for Russian agentic sessions: across 290 runs (~60k context), draft acceptance rose from 61% to **73.6%**, throughput grew by **21%**, a GPU logit mask removed CJK leaks, and prefix-cache reuse reached **97-99%**. Separately, I assembled Qwen4-35B-A3B from 4 checkpoints in a single quantization pass (fewer false refusals, LoRA to cut AI cliches, intact Vision, and an on-policy MTP head): decode rose from **111.6 to 128.4 tok/s**.
+
+### Open-source contribution
+
+I contributed a fix for Mistral 5 Nano to an open-source MTP inference project for Apple Silicon. When speculative drafts were discarded, the draft KV-cache position could become incorrect. The fix keeps the speculative state correct. It does not target speed. It shipped in stable release v3.2.1.
+
+In my check with four fixed seeds, runs with non-finite logits went from 3 of 4 to 0 of 4. This is a small regression check, not an overall failure rate.
+
+[Release notes and credits](https://github.com/youssofal/MTPLX/releases/tag/v3.2.1) · [Commit](https://github.com/youssofal/MTPLX/commit/c427279f2a48cf291dc2bd1d199e4963f312218e)
